@@ -1,4 +1,4 @@
-<p align="center"><img src="images/logo.png" width="420" alt="Nhất Phương - Xe điện"></p>
+<p align="center"><img src="logo.png" width="420" alt="Nhất Phương - Xe điện"></p>
 
 # NP Battery – Xem pin xe điện trên điện thoại
 
@@ -35,13 +35,13 @@ Xem video ngắn (khoảng 1 phút): **[Huong_dan_NP_Battery.mp4](../../releases
 Mỗi xe có một **mã 4 ký tự** (ví dụ `A1F3`), hiện ở **góc phải dưới màn hình xe** lúc vừa bật khóa. Bấm vào dòng có đúng mã đó.
 Bạn chỉ cần chọn **1 lần**, lần sau app tự kết nối đúng xe này.
 
-<img src="images/1_chon_xe.png" width="300">
+<img src="1_chon_xe.png" width="300">
 
 ## Bước 4. Xem pin
 
 Màn hình chính hiện % pin và dung lượng còn lại, cùng điện áp, dòng điện, công suất, nhiệt độ, số chu kỳ sạc và tuổi thọ pin (SOH).
 
-<img src="images/2_xem_pin.png" width="300">
+<img src="2_xem_pin.png" width="300">
 
 ## Khi cắm sạc
 
@@ -49,7 +49,7 @@ App tự hiện khung **ĐANG SẠC**, có:
 - **Thời gian ước tính đến khi đầy.** Đây chỉ là ước tính, gần đầy pin sẽ sạc chậm lại.
 - Lần sạc này đã nạp bao nhiêu kWh và tốn bao nhiêu tiền điện.
 
-<img src="images/3_dang_sac.png" width="300">
+<img src="3_dang_sac.png" width="300">
 
 ## Biểu đồ, lịch sử sạc, từng cell
 
@@ -57,7 +57,7 @@ App tự hiện khung **ĐANG SẠC**, có:
 - **Lịch sử sạc:** 10 lần sạc gần nhất. Mạch tự ghi lại, kể cả khi bạn không mở app.
 - **Điện áp từng cell:** cell lệch nhiều được tô cam hoặc đỏ.
 
-<img src="images/4_lich_su_cell.png" width="300">
+<img src="4_lich_su_cell.png" width="300">
 
 ## Cài đặt
 
@@ -67,7 +67,7 @@ Bấm **dấu 3 chấm ở góc trên bên phải**, chọn **Cài đặt thiế
 - Nhập **dung lượng pin (Ah)** và **giá điện** để app tính số Ah còn lại và tiền điện cho đúng.
 - **Đảo dấu dòng sạc:** bật lên nếu cắm sạc mà app không hiện "Đang sạc".
 
-<img src="images/5_cai_dat.png" width="300"> <img src="images/6_mat_khau.png" width="300">
+<img src="5_cai_dat.png" width="300"> <img src="6_mat_khau.png" width="300">
 
 Muốn đổi sang xe khác: bấm **dấu 3 chấm**, chọn **Đổi xe**.
 
@@ -78,7 +78,7 @@ Muốn đổi sang xe khác: bấm **dấu 3 chấm**, chọn **Đổi xe**.
 
 Trang web có đủ thông tin như app. Lưu ý: trong lúc nối Wi-Fi của xe, điện thoại sẽ không vào được 4G.
 
-<img src="images/7_trang_web.png" width="300">
+<img src="7_trang_web.png" width="300">
 
 ## ❓ Lỗi thường gặp
 
